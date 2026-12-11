@@ -23,6 +23,9 @@ p { margin: var(--zero); }
 .eyebrow, #badge { font: var(--font-small) var(--mono); color: var(--accent); letter-spacing: var(--letter-space); }
 .subtitle, .hint, footer { color: var(--muted); }
 .hint, footer { font-size: var(--font-small); }
+footer { display: grid; gap: var(--gap); }
+summary { cursor: pointer; }
+footer ul { padding-left: var(--pad); margin: var(--gap) var(--zero); }
 section { background: var(--panel); border: var(--border-width) solid var(--border); border-radius: var(--radius); padding: var(--pad); display: grid; gap: var(--gap); }
 .row { display: flex; flex-wrap: wrap; gap: var(--gap); align-items: center; }
 .heading { justify-content: space-between; margin-bottom: var(--gap); }

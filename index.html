@@ -41,8 +41,20 @@
         <a id="download" download="glados.wav">Download WAV</a>
       </div>
     </section>
-    <footer>Piper GLaDOS · Local CPU inference · No account, no API key<br>
-      UI adapted from WebKokoro. A new speech engine, not the Windows XP / Melodyne script.
+    <footer>
+      <p>Piper GLaDOS · In-browser CPU inference · No account, no API key</p>
+      <p><a href="https://github.com/RyannDaGreat/gladosvoice">Source code</a> · By Ryan Burgert</p>
+      <details>
+        <summary>Credits &amp; sources</summary>
+        <ul>
+          <li>Voice model: <a href="https://huggingface.co/Stoned-Code/piper-en_US-glados-medium">Piper GLaDOS, distributed by Stoned-Code</a>.</li>
+          <li>UI and audio checks adapted from <a href="https://github.com/RyannDaGreat/webkokoro">Ryan Burgert's WebKokoro</a>.</li>
+          <li>Original project reference: <a href="https://github.com/EtiennePerot/gladosvoicegen">Étienne Perot's gladosvoicegen</a>. This app uses a new speech engine, not its Windows XP / Melodyne automation.</li>
+          <li>Speech runtime: <a href="https://github.com/rhasspy/piper">Piper</a>, <a href="https://github.com/espeak-ng/espeak-ng">eSpeak NG</a>, <a href="https://github.com/diffusion-studio/piper-wasm">Diffusion Studio's Piper WASM</a> (based on <a href="https://github.com/wide-video/piper-wasm">wide.video's build</a>), and <a href="https://github.com/microsoft/onnxruntime">Microsoft ONNX Runtime</a>.</li>
+          <li>Browser integration informed by <a href="https://github.com/Mintplex-Labs/piper-tts-web">Mintplex Labs' piper-tts-web</a>. WAV export: <a href="https://github.com/rochars/wavefile">Rafael da Silva Rocha's wavefile</a>.</li>
+        </ul>
+        <p>GLaDOS and Portal are Valve creations. Original voice: Ellen McLain. This is an unofficial fan project, not affiliated with Valve.</p>
+      </details>
     </footer>
   </main>
   <script type="module" src="/app.js"></script>

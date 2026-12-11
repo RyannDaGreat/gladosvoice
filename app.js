@@ -132,7 +132,7 @@ worker.onmessage = ({ data }) => {
     } else if (data.type === 'ready') {
       sampleRate = data.sampleRate;
       $('status').textContent = 'Warming up the voice…';
-      $('metrics').textContent = `${sampleRate.toLocaleString()} Hz · ${data.threads} CPU threads · All speech stays in this tab`;
+      $('metrics').textContent = `${sampleRate.toLocaleString()} Hz · ${data.threads} CPU thread${data.threads === 1 ? '' : 's'} · All speech stays in this tab`;
       pending = true;
       worker.postMessage({ type: 'generate', text: 'Hello.', speed: 1 });
     } else if (data.type === 'audio') {
