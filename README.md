@@ -54,7 +54,7 @@ Checked in headless Chrome on this Apple Silicon Mac, for both development and p
 - Stop during generation and playback; replay; speed 0.7× and 1.4×; keyboard shortcut.
 - Empty input rejection and a visible error when the model request fails.
 - Desktop and 390-pixel mobile layouts, without horizontal overflow.
-- GitHub Pages-style hosting at `/gladosvoice/`, without custom headers: single-thread speech, Stop, repeat, WAV output, and expanded credits on a narrow viewport passed. First generated audio took **0.12–0.16 seconds** after loading on the tested Mac.
+- Both local GitHub Pages-style hosting and the live `/gladosvoice/` site: single-thread speech, Stop, repeat, WAV output, and expanded credits on a narrow viewport passed. First generated audio took **0.12–0.16 seconds** after loading on the tested Mac. The live site's first uncached load took **18.6 seconds**, including the asset download; network speed affects this.
 - First audio after a warm load with local multithreaded inference: **0.04–0.07 seconds**. A **9.2-second** passage generated in **0.53–0.65 seconds**. These are local measurements, not promises for other devices.
 - Local Whisper large-v3-turbo recovered the full default passage correctly, apart from punctuation/capitalization. This checks intelligibility, not subjective voice likeness.
 - npm audit: no reported vulnerabilities at verification time.
