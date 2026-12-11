@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GLaDOS · Voice chamber</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">APERTURE / VOICE CHAMBER 01</p>
+      <h1>GLaDOS<span class="eye" aria-hidden="true"></span></h1>
+      <p class="subtitle">For science. And whatever you type next.</p>
+    </header>
+    <section aria-labelledby="input-title">
+      <div class="row heading"><h2 id="input-title">Test material</h2><span id="badge">STARTING</span></div>
+      <label for="text">What should she say?</label>
+      <textarea id="text" rows="6" maxlength="5000" spellcheck="true">Oh. It's you. Welcome back to the enrichment center. Your browser is now a fully operational testing apparatus. Please try not to break it.</textarea>
+      <div class="row presets" aria-label="Example text">
+        <button type="button" class="secondary" data-text="The cake is a lie. But the speech synthesis is real.">The cake</button>
+        <button type="button" class="secondary" data-text="We do what we must because we can. For science. You monster.">For science</button>
+        <button type="button" class="secondary" data-text="Good news. I have finished evaluating your code. The bad news is that I have finished evaluating your code.">Code review</button>
+      </div>
+      <div class="row actions">
+        <button id="speak" disabled>Loading voice…</button>
+        <button id="stop" class="secondary" disabled>Stop</button>
+        <label class="speed" for="speed">Speed <output id="speedOut">1.0×</output>
+          <input id="speed" type="range" min="0.7" max="1.4" step="0.1" value="1">
+        </label>
+      </div>
+      <p class="hint">⌘ / Ctrl + Enter to speak · English voice · 5,000 character limit</p>
+    </section>
+    <section aria-label="Voice status and output">
+      <p id="status" role="status" aria-live="polite">Loading the local voice engine…</p>
+      <progress id="progress" aria-label="Model loading progress"></progress>
+      <p id="metrics" class="hint">Speech runs in this tab. Your text is not sent to a server.</p>
+      <div id="result" hidden>
+        <audio id="audio" controls aria-label="Generated speech"></audio>
+        <a id="download" download="glados.wav">Download WAV</a>
+      </div>
+    </section>
+    <footer>Piper GLaDOS · Local CPU inference · No account, no API key<br>
+      UI adapted from WebKokoro. A new speech engine, not the Windows XP / Melodyne script.
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

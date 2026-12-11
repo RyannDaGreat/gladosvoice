@@ -1,0 +1,45 @@
+/* WebKokoro's panel, row, control, and progress styles, adapted for GLaDOS. */
+:root {
+  --bg: #101315; --panel: #191e21; --border: #343c40; --text: #edf0e9;
+  --muted: #a1adae; --accent: #f4bd59; --accent-strong: #ffda8e; --danger: #ff9c8e;
+  --font: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --radius: 14px; --gap: 12px; --pad: 24px; --max-width: 780px;
+  --border-width: 1px; --progress-height: 6px; --eye-size: 22px;
+  --font-small: 0.82rem; --font-body: 1rem; --font-title: 3.6rem;
+  --font-heading: 1.1rem; --letter-space: 0.12em; --line-height: 1.6;
+  --focus-width: 2px; --focus-offset: 4px; --zero: 0; --full: 100%;
+  --dim: 0.5; --weight-bold: 650; --speed-width: 132px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: var(--zero); background: var(--bg); color: var(--text); font-family: var(--font); line-height: var(--line-height); }
+main { max-width: var(--max-width); margin: var(--zero) auto; padding: calc(var(--pad) * 2) var(--pad); display: grid; gap: var(--pad); }
+header { padding-bottom: var(--gap); }
+h1 { margin: var(--zero); font-size: var(--font-title); letter-spacing: calc(var(--letter-space) / -2); display: flex; align-items: center; gap: var(--pad); }
+h2 { margin: var(--zero); font-size: var(--font-heading); }
+p { margin: var(--zero); }
+.eye { width: var(--eye-size); height: var(--eye-size); background: var(--accent); border-radius: var(--full); box-shadow: var(--zero) var(--zero) var(--pad) var(--accent); }
+.eyebrow, #badge { font: var(--font-small) var(--mono); color: var(--accent); letter-spacing: var(--letter-space); }
+.subtitle, .hint, footer { color: var(--muted); }
+.hint, footer { font-size: var(--font-small); }
+section { background: var(--panel); border: var(--border-width) solid var(--border); border-radius: var(--radius); padding: var(--pad); display: grid; gap: var(--gap); }
+.row { display: flex; flex-wrap: wrap; gap: var(--gap); align-items: center; }
+.heading { justify-content: space-between; margin-bottom: var(--gap); }
+label { color: var(--muted); font-size: var(--font-small); }
+textarea, button, input { font: inherit; color: inherit; }
+textarea { width: var(--full); background: var(--bg); border: var(--border-width) solid var(--border); border-radius: calc(var(--radius) / 2); padding: var(--gap); resize: vertical; line-height: var(--line-height); }
+button { background: var(--accent); color: var(--bg); border: var(--border-width) solid var(--accent); border-radius: calc(var(--radius) / 2); padding: calc(var(--gap) / 2) var(--pad); font-weight: var(--weight-bold); cursor: pointer; }
+button:hover { background: var(--accent-strong); }
+button:disabled { opacity: var(--dim); cursor: not-allowed; }
+button.secondary { background: transparent; color: var(--text); border-color: var(--border); }
+button.secondary:hover { border-color: var(--accent); }
+.presets button { font-size: var(--font-small); padding: calc(var(--gap) / 3) var(--gap); }
+.actions { margin-top: var(--gap); }
+.speed { margin-left: auto; display: grid; grid-template-columns: 1fr auto; width: var(--speed-width); }
+.speed input { grid-column: 1 / -1; width: var(--full); accent-color: var(--accent); }
+progress { width: var(--full); height: var(--progress-height); accent-color: var(--accent); }
+audio { width: var(--full); margin-bottom: var(--gap); }
+a { color: var(--accent); font-size: var(--font-small); }
+:focus-visible { outline: var(--focus-width) solid var(--accent); outline-offset: var(--focus-offset); }
+body[data-error] #status { color: var(--danger); }
